@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -30,58 +31,178 @@ footer{padding-block:1.7rem 3rem;font-size:.94rem;color:#395954}
 <main>
 <header>
 <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#006454" d="M3 13 12 4h16l9 9-17 24z"/><path fill="#39bc92" d="m3 13 9-9 4 9 4 24z"/><path fill="#6ce6bf" d="M12 4h16l-4 9h-8z"/><path fill="#109577" d="M16 13h8l-4 24z"/></svg>Emerald Forge Studios</div>
+
 <h1>ZUNO VR Privacy Policy</h1>
-<p>Last updated <time datetime="2026-12-19">December 19, 2026</time></p>
-<p>Emerald Forge Studios operates ZUNO VR, a multiplayer game for Meta Quest. This policy explains what information we use when you play, what other players can see and hear, and how to ask us to delete your data.</p>
-<nav aria-label="Privacy policy sections"><a href="#data">Game data</a><a href="#voice">Voice chat</a><a href="#safety">Player reports</a><a href="#retention">How long we keep data</a><a href="#requests">Delete my data</a></nav>
+<p>Last updated <time datetime="2026-12-20">December 20, 2026</time></p>
+
+<p>Emerald Forge Studios develops ZUNO VR, a multiplayer virtual reality game for Meta Quest. This policy explains how information is processed, how multiplayer and safety systems work, and how players can exercise their privacy rights.</p>
+
+<p>Multiplayer services are currently being prepared for restricted private testing. Public multiplayer access is disabled. This policy describes the intended data practices when these services are enabled.</p>
+
+<nav aria-label="Privacy policy sections">
+<a href="#data">Game data</a>
+<a href="#voice">Voice chat</a>
+<a href="#safety">Player safety</a>
+<a href="#providers">Service providers</a>
+<a href="#retention">Data retention</a>
+<a href="#children">Younger players</a>
+<a href="#requests">Delete my data</a>
+</nav>
 </header>
+
 <section id="data">
-<h2>What happens when you play</h2>
-<p><strong>Signing in.</strong> We use Meta account authorization to check that you can access ZUNO VR. We process the sign-in result and a user ID specific to the game. Microsoft PlayFab uses a player ID to recognize your game account when you return.</p>
-<p><strong>Moving in VR.</strong> The game uses the position and direction of your headset and controllers to move your avatar. When you join a room, Photon relays game information such as avatar movements and room events so other players can see your actions in real time.</p>
-<p><strong>Connecting to a room.</strong> Photon, operated by Exit Games, processes your IP address, player identifier and room information to connect you to a multiplayer session. Microsoft PlayFab processes login information such as IP address and sign-in time. It can estimate your general location from your IP address. These services help us run the game and investigate connection problems.</p>
+<h2>Information we process</h2>
+
+<p><strong>Account authentication.</strong> We use Meta account authorization, your app-specific Meta user ID and short-lived authentication proofs to verify your eligibility to access ZUNO VR. Microsoft PlayFab creates or retrieves a game account associated with your app-specific identifier. Photon uses authentication credentials to establish multiplayer and voice connections.</p>
+
+<p><strong>Usernames.</strong> We request your Meta Horizon username to display your name in multiplayer rooms and on your avatar. If an eligible username cannot be verified, a generated player label may be displayed instead.</p>
+
+<p><strong>Staff aliases.</strong> Authorized staff may use generated display aliases. These aliases do not change account permissions or remove moderation history. Other clients may still receive the associated game account identifier. Staff aliases do not guarantee anonymity.</p>
+
+<p><strong>Gameplay information.</strong> The game processes headset and controller positions, rotations, room selections, equipment selections, gameplay contacts and other game actions. This information is used to operate multiplayer, display avatars, synchronize gameplay and enforce game rules.</p>
+
+<p><strong>Connection information.</strong> Our service providers may process IP addresses, account identifiers, connection times and technical information necessary to operate their services. IP addresses may also be processed temporarily for request limits and security. Providers may estimate general geographic location from an IP address.</p>
+
+<p><strong>Application and device integrity.</strong> We submit application and device integrity tokens to Meta to verify application authenticity and eligibility. Our backend checks integrity results, application versions, signing certificates and authentication challenges. The game service does not store Meta's device identifier in its security database.</p>
 </section>
+
 <section id="voice">
-<h2>Voice chat</h2>
-<p><strong>ZUNO VR does not record or store voice conversations.</strong> When your microphone is active, the game uses Photon Voice from Exit Games to send live audio to other players in your voice channel. They can hear your voice and may also hear people or sounds nearby.</p>
-<p>To prevent the game from picking up audio, turn off microphone access for ZUNO VR in your headset settings. Avoid sharing private details like your address or school in voice chat.</p>
+<h2>Voice chat and shared audio</h2>
+
+<p>When microphone access is permitted and voice chat is enabled, Photon Voice transmits live speech to nearby players. Footstep and water splash events may also be shared to provide positional game audio.</p>
+
+<p><strong>The ZUNO VR game service does not record voice conversations or store voice transcripts.</strong> Other players may independently capture information they receive during gameplay.</p>
+
+<p>Players can disable microphone access through their Meta Quest settings. Avoid sharing personal information such as your address, school, passwords or contact details through voice chat.</p>
 </section>
+
 <section id="safety">
-<h2>Player reports, bans and staff roles</h2>
-<p>If a player sends a report through Meta’s reporting service, our moderation team may receive the players’ identifiers, the reason for the report and evidence the player submits. We use this information to investigate what happened and decide whether to take action. Evidence may include information about other players in the room.</p>
-<p>If we ban an account, we may save the player ID, ban status and any expiration date so the restriction still applies when the player returns. If we assign a staff role, we may save the player ID and role so the game can give that person the correct permissions.</p>
+<h2>Player safety, moderation and security</h2>
+
+<p>We process gameplay and account information to investigate rule violations, prevent unauthorized access, identify suspicious activity and maintain multiplayer safety.</p>
+
+<p>Invalid requests may be rejected. Repeated tracking anomalies or unauthorized entry into restricted areas may result in disconnection. Unusual movement alone does not automatically result in an account ban.</p>
+
+<p>Authorized staff may issue warnings, freezes, removals and temporary or permanent bans.</p>
+
+<p>Moderation records may include:</p>
+<ul>
+<li>The acting and affected game account identifiers.</li>
+<li>The date and time of an action.</li>
+<li>The type of moderation action and selected option.</li>
+<li>Ban reasons, status and expiration dates.</li>
+<li>Staff roles and associated permissions.</li>
+</ul>
+
+<p>Reports submitted through Meta's reporting tools may include player identifiers, report reasons and supporting evidence. We may use information received through these tools to investigate incidents.</p>
+
+<p>Players may request a review of moderation decisions using the contact information below.</p>
 </section>
-<section>
-<h2>Who receives information</h2>
-<p>Meta handles account authorization and reports submitted through its tools. Microsoft PlayFab provides player account services. Photon provides multiplayer networking and live voice chat. Players in your room receive the information needed to see and interact with your avatar.</p>
-<p>Studio team members who handle support or moderation may review information relevant to a request or incident. We may disclose information when required by law. We do not sell player information.</p>
+
+<section id="providers">
+<h2>Service providers and information sharing</h2>
+
+<p>ZUNO VR uses the following service providers:</p>
+
+<ul>
+<li><strong>Meta:</strong> Account authorization, app-specific user identifiers, Horizon usernames, application integrity verification and platform reporting tools.</li>
+
+<li><strong>Microsoft PlayFab:</strong> Game account management and multiplayer authentication services.</li>
+
+<li><strong>Photon and Photon Voice (Exit Games):</strong> Multiplayer connections, game networking and live voice communication.</li>
+
+<li><strong>Cloudflare:</strong> Backend hosting, room coordination, security storage, request limits and service availability.</li>
+
+<li><strong>GitHub Pages:</strong> Hosting the studio website and privacy policy.</li>
+</ul>
+
+<p>Other players receive information necessary to participate in multiplayer, including visible names, avatar movements, game actions and live voice audio when enabled.</p>
+
+<p>Authorized studio personnel may access information necessary to provide support, investigate security incidents or perform moderation duties.</p>
+
+<p>Service providers may process information under their own privacy policies and retention settings. Information may be processed in countries other than your country of residence.</p>
+
+<p>We do not sell player information. We may disclose information when legally required.</p>
 </section>
+
 <section id="retention">
-<h2>How long we keep data</h2>
-<p>We use movement updates and microphone audio in real time during play. We do not save voice chat audio. We keep game account identifiers while needed to support your account. Connection logs, reports and support messages are kept only as long as needed to resolve the issue or meet a legal obligation.</p>
-<p>We keep any staff assignment while the role is active and any ban record while needed to enforce the restriction. The deletion rules below apply to these records too.</p>
+<h2>Data storage and retention</h2>
+
+<p><strong>Active gameplay.</strong> Room state, headset and controller poses, visible names, aliases, equipment information and short-lived session credentials are held in memory during active sessions. Room leases end on departure, timeout or after two hours. Disconnected sessions may briefly reserve space for reconnection.</p>
+
+<p>Raw motion history and rejected movement samples are not written to the game's security database. Expired authentication challenges and rate-limit records are cleared periodically.</p>
+
+<p><strong>Moderation audit records.</strong> Completed privileged actions are scheduled for deletion after 30 days during the next cleanup, normally within an additional day. Service or timer failures may delay cleanup.</p>
+
+<p><strong>Temporary bans.</strong> Temporary restrictions stop applying when their expiration time is reached. Expired records are removed during cleanup. The standard ban hammer restriction lasts 24 hours.</p>
+
+<p><strong>Permanent bans and staff roles.</strong> These records remain until revoked or removed, subject to applicable privacy rights and legal requirements.</p>
+
+<p><strong>Private testing access.</strong> Authorized tester identifiers and verified owner identifiers remain configured until changed or removed by the operator.</p>
+
+<p><strong>Game accounts.</strong> PlayFab retains underlying game account information independently. Uninstalling ZUNO VR does not automatically delete account records.</p>
+
+<p><strong>Support and reports.</strong> Support communications and reports are retained as necessary to address the request, investigate incidents or meet legal obligations.</p>
+
+<p>Service providers may maintain separate technical records and backups according to their own retention settings. Removing active database records may not immediately remove provider backups.</p>
 </section>
-<section>
+
+<section id="children">
 <h2>Younger players</h2>
-<p>ZUNO VR is intended for players aged <strong>13 and older (13+)</strong>. If you believe someone under 13 has shared personal information with us, please <a href="#requests">contact us</a> so we can investigate and address it.</p>
-<p>Parents and guardians can contact us about their child’s information, including to ask for deletion. Please avoid sharing a child’s real name or other private details in a public report or forum.</p>
+
+<p>ZUNO VR is intended for players aged <strong>13 and older (13+)</strong>, subject to applicable regional age requirements and Meta platform eligibility rules.</p>
+
+<p>We do not knowingly collect personal information from children below the applicable minimum age. If we become aware of such information, we will investigate and take appropriate action, including deletion where required.</p>
+
+<p>Parents and guardians may contact us regarding their child's information, privacy concerns or deletion requests.</p>
+
+<p>Players should avoid sharing private information about themselves or others through multiplayer voice chat, usernames or public reports.</p>
 </section>
+
 <section id="requests">
-<h2>How to access, correct or delete your data</h2>
-<p>Any player, including a player who cannot sign in, can request deletion for free from anywhere. A parent or guardian can also make a request for a child.</p>
+<h2>Access, correction and deletion requests</h2>
+
+<p>Players may request access to, correction of or deletion of their personal information, subject to applicable law. Players may also request a review of moderation decisions.</p>
+
+<p>Requests can be made free of charge without signing into ZUNO VR. Parents and guardians may submit requests on behalf of their children.</p>
+
 <ol>
-<li>Email Emerald Forge Studios at <a href="mailto:eforgestudiosvr@gmail.com">eforgestudiosvr@gmail.com</a>. For deletion, use the subject <strong>Delete my ZUNO VR data</strong>.</li>
-<li>Tell us what you want us to delete, correct or provide. Include your ZUNO VR player ID if you know it. If you don’t, we’ll help locate the account. Never send a password or sign-in code.</li>
-<li>We may ask for limited information to verify the request. We use your email address and message to handle the request and reply to you.</li>
+<li>Email Emerald Forge Studios at <a href="mailto:eforgestudiosvr@gmail.com">eforgestudiosvr@gmail.com</a>. For deletion requests, use the subject <strong>Delete my ZUNO VR data</strong>.</li>
+
+<li>Explain what information you want us to access, correct or delete. Include your game account identifier if known.</li>
+
+<li>We may request limited additional information to verify account ownership. Never send passwords, authentication codes, account proof tokens or secret keys.</li>
 </ol>
-<p>Once verified, we delete the requested game data without undue delay and arrange deletion with providers that hold it for us. If a law requires us to keep a specific record, we keep only what it requires for the required period and explain the reason where permitted.</p>
-<p>Deleting ZUNO VR data can remove saved game information and permissions. Your separate Meta account stays open. Use the same email for privacy questions.</p>
+
+<p>After verification, we will process valid requests without undue delay and coordinate deletion with relevant service providers where required.</p>
+
+<p>Deletion requests may involve game accounts, staff assignments, moderation records, private testing access and associated account identifiers.</p>
+
+<p>Where information must be retained under applicable law, we will retain only the necessary information for the required period and explain the reason where permitted.</p>
+
+<p>Deleting ZUNO VR data may remove saved game information, access permissions and account associations. It does not delete your separate Meta account.</p>
+
+<p>Use the same contact email for privacy questions and concerns.</p>
 </section>
+
+<section>
+<h2>Data security</h2>
+
+<p>We use authentication checks, restricted administrative access, encrypted network connections, server-side permission checks and protected backend credentials to help safeguard player information.</p>
+
+<p>No online service can guarantee absolute security. Players should protect their account credentials and report suspected security issues to Emerald Forge Studios.</p>
+</section>
+
 <section>
 <h2>Changes to this policy</h2>
-<p>When our practices change, we’ll update this page and the “Last updated” date.</p>
+
+<p>We may update this privacy policy when our services, data practices or legal obligations change. The latest version will be available on the Emerald Forge Studios website with an updated revision date.</p>
 </section>
+
 </main>
-<footer>Emerald Forge Studios &nbsp;·&nbsp; ZUNO VR &nbsp;·&nbsp; <a href="#">Back to top</a></footer>
+
+<footer>
+Emerald Forge Studios &nbsp;·&nbsp; ZUNO VR &nbsp;·&nbsp; <a href="#">Back to top</a>
+</footer>
 </body>
 </html>
